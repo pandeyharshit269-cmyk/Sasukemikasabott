@@ -1,0 +1,8 @@
+.env
+.env.*
+*.log
+*token*.txt
+*secret*
+*cookie*
+__pycache__/
+*.pyc
